@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>冬進東北走一回｜2026.12.26 – 2027.01.06 互動旅行手冊</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF7F2',
+            surface: '#FFFFFF',
+            sand: '#F4EFE6',
+            terracotta: '#C05746',
+            'terracotta-light': '#F9ECE9',
+            cedar: '#2D4A3E',
+            'cedar-light': '#E9F0EC',
+            charcoal: '#2C2A29',
+            slate: '#6B6661',
+            hairline: '#E2DBD0',
+            amberwarm: '#B4691E',
+            'amberwarm-light': '#FDF5E9'
+          },
+          fontFamily: {
+            serif: ['"Noto Serif TC"', 'Georgia', 'serif'],
+            sans: ['"Noto Sans TC"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          },
+          boxShadow: {
+            editorial: '0 2px 14px rgba(44, 42, 41, 0.04)',
+            sticky: '0 4px 20px rgba(44, 42, 41, 0.06)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      background-color: #FAF7F2;
+      color: #2C2A29;
+    }
+    body {
+      font-family: "Noto Sans TC", sans-serif;
+      background-color: #FAF7F2;
+      background-image: radial-gradient(rgba(44, 42, 41, 0.035) 1px, transparent 0);
+      background-size: 20px 20px;
+      overflow-x: hidden;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .timeline-line::before {
+      content: '';
+      position: absolute;
+      top: 1.35rem;
+      bottom: -0.75rem;
+      left: 0.4375rem;
+      width: 1.5px;
+      background-color: #E2DBD0;
+    }
+    .timeline-item:last-child .timeline-line::before {
+      display: none;
+    }
+    .task-checkbox:checked + span {
+      text-decoration: line-through;
+      color: #6B6661;
+    }
+    .day-card {
+      scroll-margin-top: 128px;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-terracotta/20 selection:text-terracotta">
+
+  <header class="border-b border-hairline bg-paper/95 pt-7 pb-6 px-4 sm:px-6">
+    <div class="max-w-[860px] mx-auto">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold tracking-widest uppercase text-cedar bg-cedar-light px-2.5 py-1 rounded-full">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" stroke-linecap="round"/>
+          </svg>
+          WINTER TRAVEL JOURNAL 2026–2027
+        </span>
+        <span class="text-xs text-slate tracking-wider font-medium">12 DAYS ・ JAPAN</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-4xl font-black tracking-tight text-charcoal leading-tight">
+        冬進東北走一回
+      </h1>
+      <p class="mt-2 text-sm sm:text-base text-slate font-medium tracking-wide">
+        2026.12.26 (六) — 2027.01.06 (三) ・ 東京・青森・函館・仙台
+      </p>
+
+      <div class="mt-5 pt-4 border-t border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 sm:pb-0" role="tablist" aria-label="行程區域篩選">
+          <button type="button" data-filter="all" class="filter-btn active px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-charcoal text-white shrink-0">
+            全部 12 天
+          </button>
+          <button type="button" data-filter="tokyo" class="filter-btn px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-sand text-charcoal hover:bg-hairline shrink-0">
+            東京篇 (12/26–30)
+          </button>
+          <button type="button" data-filter="aomori" class="filter-btn px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-sand text-charcoal hover:bg-hairline shrink-0">
+            青森・函館 (12/31–1/3)
+          </button>
+          <button type="button" data-filter="sendai" class="filter-btn px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-sand text-charcoal hover:bg-hairline shrink-0">
+            仙台篇 (1/3–6)
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="toggle-quickref-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border border-terracotta/40 bg-terracotta-light text-terracotta hover:bg-terracotta hover:text-white transition-colors">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            </svg>
+            <span id="quickref-btn-label">收合航班與住宿</span>
+          </button>
+          <button type="button" id="toggle-all-backups-btn" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-medium border border-hairline bg-surface text-slate hover:text-charcoal hover:border-charcoal/30 transition-colors">
+            <span id="backups-btn-label">展開全部備案</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-hairline shadow-sticky" aria-label="每日快速跳轉">
+    <div class="max-w-[860px] mx-auto px-3 sm:px-6 py-2.5">
+      <div id="date-nav-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+    </div>
+  </nav>
+
+  <main class="max-w-[860px] mx-auto px-4 sm:px-6 pt-6 pb-20 space-y-6">
+
+    <section id="quickref-panel" class="bg-surface border border-hairline rounded-2xl p-4 sm:p-6 shadow-editorial transition-all">
+      <div class="flex items-center justify-between pb-3 mb-4 border-b border-hairline">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+          <h2 class="font-serif text-lg font-bold text-charcoal">航班・住宿・票券速查總覽</h2>
+        </div>
+        <span class="text-xs text-slate">隨身核對卡</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-sand/70 rounded-xl p-4 border border-hairline/80 space-y-3">
+          <h3 class="text-xs font-bold tracking-wider uppercase text-cedar flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>
+            </svg>
+            去回程航班與報到提醒
+          </h3>
+          <div class="space-y-2.5 text-sm">
+            <div class="bg-surface p-2.5 rounded-lg border border-hairline flex items-center justify-between gap-2">
+              <div>
+                <div class="text-xs text-slate">12/26 (六) 21:30 桃園第一航廈報到</div>
+                <div class="text-xs text-slate mt-0.5">12/27 (日) 去程・台灣虎航 <strong class="text-terracotta">IT216</strong></div>
+                <div class="font-semibold text-charcoal mt-0.5">桃園 TPE 00:10 → 東京羽田 HND 04:00</div>
+              </div>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-terracotta-light text-terracotta font-medium shrink-0">紅眼航班</span>
+            </div>
+            <div class="bg-surface p-2.5 rounded-lg border border-hairline flex items-center justify-between gap-2">
+              <div>
+                <div class="text-xs text-slate">1/6 (三) 回程・星宇航空 <strong class="text-cedar">JX863</strong></div>
+                <div class="font-semibold text-charcoal mt-0.5">仙台 SDJ 17:25 → 桃園 TPE 20:35</div>
+              </div>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-cedar-light text-cedar font-medium shrink-0">14:00 赴機場</span>
+            </div>
+          </div>
+
+          <div class="pt-2 border-t border-hairline/80">
+            <h4 class="text-xs font-bold text-charcoal mb-2">全程使用票券一覽</h4>
+            <div class="flex flex-wrap gap-1.5 text-xs">
+              <span class="px-2 py-1 rounded-md bg-surface border border-hairline text-charcoal">西瓜卡 Suica</span>
+              <span class="px-2 py-1 rounded-md bg-surface border border-hairline text-charcoal">都營地下鐵一日券</span>
+              <span class="px-2 py-1 rounded-md bg-surface border border-hairline text-charcoal">JR 東京都市地區周遊券 (Tokunai Pass)</span>
+              <span class="px-2 py-1 rounded-md bg-surface border border-hairline text-charcoal">東京地鐵 48 小時券</span>
+              <span class="px-2 py-1 rounded-md bg-terracotta-light border border-terracotta/30 text-terracotta font-semibold">JR 東日本・南北海道鐵路周遊券 (6日廣域PASS)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-sand/70 rounded-xl p-4 border border-hairline/80 space-y-2.5">
+          <h3 class="text-xs font-bold tracking-wider uppercase text-cedar flex items-center gap-1.5">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/>
+            </svg>
+            三城住宿據點（點擊開啟地圖）
+          </h3>
+
+          <div class="space-y-2 text-sm">
+            <div class="bg-surface p-2.5 rounded-lg border border-hairline">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="text-[11px] font-semibold text-terracotta">12/27 – 12/30 (4晚) ・ 大宮</span>
+                  <div class="font-bold text-charcoal">Daiwa Roynet Hotel Ōmiya-Nishiguchi</div>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Daiwa+Roynet+Hotel+Omiya+Nishiguchi" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1 text-xs font-medium px-2 py-1 rounded bg-sand hover:bg-charcoal hover:text-white text-charcoal transition-colors">
+                  地圖 ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-surface p-2.5 rounded-lg border border-hairline">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="text-[11px] font-semibold text-cedar">12/31 – 1/2 (3晚) ・ 青森</span>
+                  <div class="font-bold text-charcoal">青森大和ROYNET酒店 (Daiwa Roynet Hotel Aomori)</div>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Daiwa+Roynet+Hotel+Aomori" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1 text-xs font-medium px-2 py-1 rounded bg-sand hover:bg-charcoal hover:text-white text-charcoal transition-colors">
+                  地圖 ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-surface p-2.5 rounded-lg border border-hairline">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="text-[11px] font-semibold text-amberwarm">1/3 – 1/5 (3晚) ・ 仙台</span>
+                  <div class="font-bold text-charcoal">三井花園飯店仙台 (Mitsui Garden Hotel Sendai)</div>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Mitsui+Garden+Hotel+Sendai" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1 text-xs font-medium px-2 py-1 rounded bg-sand hover:bg-charcoal hover:text-white text-charcoal transition-colors">
+                  地圖 ↗
+                </a>
+              </div>
+              <p class="mt-1.5 text-xs text-slate bg-amberwarm-light/70 px-2 py-1 rounded border border-amberwarm/20">
+                🚇 <strong>大型行李動線：</strong>JR 仙台站走地下通道轉地鐵南北線（綠線）搭 1 站至「廣瀨通站」，<strong>東出口設有電梯</strong>。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4 pt-3.5 border-t border-hairline">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold text-charcoal">📌 旅途關鍵任務檢核（點擊可打勾記錄）</span>
+          <button type="button" id="reset-tasks-btn" class="text-[11px] text-slate hover:text-terracotta underline">重設勾選</button>
+        </div>
+        <div id="checklist-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs"></div>
+      </div>
+    </section>
+
+    <div id="itinerary-container" class="space-y-6"></div>
+
+  </main>
+
+  <footer class="border-t border-hairline bg-sand/60 py-8 px-4 text-center text-xs text-slate">
+    <div class="max-w-[860px] mx-auto space-y-2">
+      <p class="font-serif text-sm font-bold text-charcoal">冬進東北走一回 ・ 2026–2027</p>
+      <p>祝旅途平安順心，跨年雪景與溫泉滿載而歸。</p>
+      <div class="pt-2">
+        <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-surface border border-hairline text-charcoal font-medium hover:border-charcoal transition-colors">
+          ↑ 回到頁面頂部
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const ITINERARY_DATA = [
+      {
+        id: 'day-1',
+        dayNum: 'DAY 01',
+        shortDate: '12/26',
+        fullDate: '2026/12/26 (六)',
+        region: 'tokyo',
+        regionLabel: '啟程日',
+        title: '桃園機場第一航廈報到・準備搭乘紅眼班機',
+        passes: ['機場捷運'],
+        alerts: [
+          '預計 21:30 到達桃園機場第一航廈報到，搭機時間為隔日（12/27）00:10 台灣虎航 IT216。'
+        ],
+        timetables: [
+          { label: '機場報到', detail: '預計 21:30 抵達桃園國際機場第一航廈報到' },
+          { label: '去程班機', detail: '12/27 00:10 台灣虎航 IT216 桃園起飛 → 04:00 抵達東京羽田機場' }
+        ],
+        steps: [
+          {
+            title: '搭乘機場捷運前往桃園機場第一航廈（預計 09:30 報到）',
+            note: '提前確認證件與行李準備，準備迎接隔日凌晨 00:10 飛往東京羽田的紅眼航班。',
+            mapQuery: '桃園國際機場第一航廈'
+          }
+        ],
+        candidates: []
+      },
+      {
+        id: 'day-2',
+        dayNum: 'DAY 02',
+        shortDate: '12/27',
+        fullDate: '2026/12/27 (日)',
+        region: 'tokyo',
+        regionLabel: '東京篇',
+        title: '下町錢湯、紫兔子與東京都廳夜間燈光秀',
+        passes: ['西瓜卡 Suica (搭JR・不可搭新幹線)', '羽田單軌列車假日套票', '都營地下鐵一日券 (One Day Pass)'],
+        alerts: [
+          '高輪 Gateway City 2F「MoN Takanawa 紫兔子展示」今日為最後一天展期，務必把握時間前往！'
+        ],
+        timetables: [
+          { label: '抵達與交通', detail: '04:00 抵達羽田 → 單軌列車(假日套票)至濱松町轉 JR 新宿 → 啟用都營地下鐵一日券' },
+          { label: '夜間燈光秀', detail: '東京都廳投影時段：18:30 孤獨搖滾 / 19:00 哥吉拉 / 19:30 皮卡丘' }
+        ],
+        steps: [
+          {
+            title: '04:00 抵達羽田機場 → 搭乘東京單軌列車（假日套票）',
+            note: '羽田機場可順道尋找 3F 大廳哥吉拉雕像與 2F 大廳投影。',
+            mapQuery: '羽田機場第3航廈'
+          },
+          {
+            title: 'JR 新宿站（南閘口附近寄放行李）',
+            note: '先將大件行李寄放於新宿南閘口置物櫃，輕裝展開市區行程；接著啟用「都營地下鐵一日券」。',
+            mapQuery: '新宿駅 南口'
+          },
+          {
+            title: '築地市場 & 淺草下町巡禮（都營大江戶線 / 淺草線）',
+            note: '沿都營線走訪築地市場與淺草周邊（新宿 > 築地市場 > 淺草 > 兩國）。',
+            mapQuery: '築地場外市場'
+          },
+          {
+            title: '兩國湯屋江戶遊（10:00 開門）',
+            note: '搭乘紅眼班機後的最佳放鬆據點，享受江戶風情溫泉與岩盤浴。',
+            mapQuery: '両国湯屋江戸遊'
+          },
+          {
+            title: '高輪 Gateway City 2F MoN Takanawa（紫兔子最終日展示）',
+            note: '由兩國經大門/泉岳寺前往高輪 Gateway 區域參觀展覽。',
+            mapQuery: '高輪ゲートウェイ駅'
+          },
+          {
+            title: '東京都廳夜間燈光秀（都營大江戶線「都廳前站」）',
+            note: '兩國經飯田橋搭都營大江戶線（車程約 26 分）直達都廳前，觀賞 18:30 孤獨搖滾、19:00 哥吉拉、19:30 皮卡丘光雕投影。',
+            mapQuery: '東京都庁舎'
+          },
+          {
+            title: 'JR 新宿南閘口取回行李 → 前往大宮飯店入住',
+            note: '搭乘 JR 埼京線或湘南新宿線北上至大宮站西口，入住 Daiwa Roynet Hotel Ōmiya-Nishiguchi。',
+            mapQuery: 'Daiwa Roynet Hotel Omiya Nishiguchi'
+          }
+        ],
+        candidates: [
+          { category: '景點備案', name: '東京晴空塔（押上）', desc: '保留在備案清單，視當日體力與時間彈性調整', mapQuery: '東京スカイツリー' },
+          { category: '景點', name: '羽田機場哥吉拉', desc: '3F 大廳哥吉拉雕像與 2F 大廳投影展示', mapQuery: '羽田空港 第3ターミナル' },
+          { category: '購物', name: '吉備子屋', desc: '手工製作可愛桃鈴伴手禮', mapQuery: '吉備子屋 浅草' },
+          { category: '伴手禮', name: '和泉屋本店', desc: '超人氣貓咪造型仙貝', mapQuery: '和泉屋本店 浅草' },
+          { category: '購物', name: 'BEAMS 期間限定店', desc: '東京限定選品與聯名商品', mapQuery: 'BEAMS JAPAN 新宿' },
+          { category: '美食', name: '築地山長 玉子燒 / 丸武玉子燒', desc: '築地場外市場必吃現煎厚蛋燒', mapQuery: '築地山長' },
+          { category: '美食', name: '炸豬排 一勝', desc: '厚切多汁炸豬排名店', mapQuery: 'とんかつ 一勝' }
+        ]
+      },
+      {
+        id: 'day-3',
+        dayNum: 'DAY 03',
+        shortDate: '12/28',
+        fullDate: '2026/12/28 (一)',
+        region: 'tokyo',
+        regionLabel: '東京篇',
+        title: '中央線玩具挖寶、氣象神社與府中 RAKU SPA 聯名湯',
+        passes: ['西瓜卡 Suica (搭JR・不可搭新幹線)', 'JR 東京都市地區周遊券 (都区内パス / Tokunai Pass)'],
+        alerts: [
+          '高円寺冰川神社／氣象神社參拜與御守授與所 17:00 關門，請留意抵達時間。',
+          '晚間以「RAKU SPA Station 府中（黃金神威聯名湯）」為優先安排。'
+        ],
+        timetables: [
+          { label: '票券購買', detail: '大宮搭 JR 至「高田馬場站」售票機購買 Tokunai Pass (都区内パス)' }
+        ],
+        steps: [
+          {
+            title: 'JR 大宮 → JR 高田馬場（購買 Tokunai Pass）',
+            note: '進入東京 23 區邊界站購買 JR 東京都市地區周遊券，今日中央線沿線移動全靠它。',
+            mapQuery: '高田馬場駅'
+          },
+          {
+            title: '新宿諏訪神社',
+            note: '步行或轉乘前往高田馬場／新宿區域的歷史神社參拜。',
+            mapQuery: '新宿諏訪神社'
+          },
+          {
+            title: '新宿觀光案內所（領哥吉拉小卡）＆ L-Breath Shinjuku Store',
+            note: '觀光案內所開放時間 10:00~19:00；旁邊即為大型戶外露營用品專賣店 L-Breath。',
+            mapQuery: 'L-Breath 新宿店'
+          },
+          {
+            title: '午餐：SHAKE SHACK 漢堡 新宿南露台店',
+            note: '位於新宿南口露台區的人氣美式漢堡。',
+            mapQuery: 'Shake Shack 新宿サザンテラス店'
+          },
+          {
+            title: '高円寺冰川神社／氣象神社 ＆ 高円寺純情商店街',
+            note: '日本唯一供奉氣象之神的神社（注意 17:00 關門），參拜後漫步純情商店街。',
+            mapQuery: '高円寺氷川神社 気象神社'
+          },
+          {
+            title: '中野商店街 ＆ 中野百老匯（Nakano Broadway）',
+            note: '動漫模型、懷舊玩具與古著挖寶聖地。',
+            mapQuery: '中野ブロードウェイ'
+          },
+          {
+            title: '晚間優先：RAKU SPA Station 府中（黃金神威聯名湯）',
+            note: '優先前往府中體驗《黃金神威》聯名湯與設施，結束後返回大宮休息。',
+            mapQuery: 'RAKU SPA Station 府中'
+          }
+        ],
+        candidates: [
+          { category: '替代備案', name: '池袋・黃金神威聯名咖啡廳', desc: '若府中行程有變動可改回池袋聯名咖啡廳', mapQuery: '池袋駅' },
+          { category: '咖啡', name: '喫茶 絵夢（中野）', desc: '懷舊昭和風咖啡廳有簡餐（注意：無禁菸環境）', mapQuery: '喫茶 絵夢 中野' },
+          { category: '烘焙', name: 'Truffle Bakery 新宿店', desc: '超人氣白松露鹽麵包', mapQuery: 'TruffleBAKERY 新宿' },
+          { category: '超市', name: '成城石井 Seijo Ishii', desc: '可尋找大谷翔平推薦款優格與精緻零食', mapQuery: '成城石井 新宿' },
+          { category: '美食', name: 'Buchi Asagayaten（數碼太一燒肉店）', desc: '位於阿佐谷的人氣燒肉店', mapQuery: '焼肉 ぶち 阿佐ヶ谷店' }
+        ]
+      },
+      {
+        id: 'day-4',
+        dayNum: 'DAY 04',
+        shortDate: '12/29',
+        fullDate: '2026/12/29 (二)',
+        region: 'tokyo',
+        regionLabel: '東京篇',
+        title: '以烏森神社為主軸・新橋、銀座、日比谷與東京車站順遊',
+        passes: ['東京地鐵 48 小時券 (TOKYO CITY PASS)', '西瓜卡 Suica (大宮往返市區)'],
+        alerts: [
+          '今日以「烏森神社」為核心重心；日本橋日枝神社與東京鐵塔列為當日視時間充裕度的加碼備案。',
+          '今日起啟用「東京地鐵 48 小時券」，可一路連續使用至明日（12/30）東京市區移動。'
+        ],
+        timetables: [
+          { label: '營業時間參考', detail: '爐端武藏（新橋）15:30 開始營業' }
+        ],
+        steps: [
+          {
+            title: '大宮 → JR 新橋 → 烏森神社（當日重點首站）',
+            note: '以烏森神社為主軸展開行程，參拜並挑選特色御守。',
+            mapQuery: '烏森神社'
+          },
+          {
+            title: '新橋／汐留周邊順遊（博品館 TOY PARK 銀座本店 / NTV Big Clock）',
+            note: '逛逛新橋站旁的 4 層樓玩具店博品館與宮崎駿大鐘，15:30 後可接爐端武藏。',
+            mapQuery: '博品館TOY PARK銀座本店'
+          },
+          {
+            title: '日比谷站（哥吉拉發車音樂）→ 銀座（伊東屋文具 / Workman）',
+            note: '順路前往日比谷站與銀座商圈，採買文具、機能服飾與白松露鹽麵包。',
+            mapQuery: '銀座 伊東屋'
+          },
+          {
+            title: '東京車站周邊 → 返回大宮',
+            note: '於東京車站一帶悠閒逛街或享用下午茶／晚餐後，搭車返回大宮飯店。',
+            mapQuery: '東京駅'
+          }
+        ],
+        candidates: [
+          { category: '加碼備案', name: '日本橋日枝神社', desc: '白蘿蔔御守／股票上升祈願，視當日時間彈性加碼', mapQuery: '日本橋日枝神社' },
+          { category: '加碼備案', name: '東京鐵塔 ＆ FAMIMA PARK', desc: '視當日時間與體力決定是否前往', mapQuery: '東京タワー' },
+          { category: '景點', name: 'NTV Big Clock（宮崎駿大鐘）', desc: '汐留日本電視台外牆巨型機械大鐘', mapQuery: '日テレ大時計' },
+          { category: '烘焙', name: 'Truffle Bakery 東京車站店 / 有樂町店', desc: '方便順路購買白松露鹽麵包', mapQuery: 'Truffle mini 有楽町' },
+          { category: '美食', name: '爐端武藏（新橋）', desc: '15:30 開始營業，氣氛熱鬧的平價爐端燒', mapQuery: '炉ばた 武蔵 新橋' },
+          { category: '甜點', name: 'Afternoon Tea TEAROOM', desc: '經典義大利麵與季節水果千層蛋糕', mapQuery: 'Afternoon Tea TEAROOM 銀座' }
+        ]
+      },
+      {
+        id: 'day-5',
+        dayNum: 'DAY 05',
+        shortDate: '12/30',
+        fullDate: '2026/12/30 (三)',
+        region: 'tokyo',
+        regionLabel: '東京篇',
+        title: '兌換 JR PASS、神保町書街與澀谷跨年前哨',
+        passes: ['東京地鐵 48 小時券 (TOKYO CITY PASS)', '西瓜卡 Suica'],
+        alerts: [
+          '⚠️ 最高優先任務：務必於晚上 9 點前換好「JR 東日本・南北海道鐵路周遊券」！各站窗口營業時間不同：上野 (08:00~18:00)、澀谷 (09:00~18:00)、大宮 (10:00~17:00)。建議早上在上野站直接完成兌換！'
+        ],
+        timetables: [
+          { label: 'JR PASS 兌換', detail: '上野站 08:00~18:00 ｜ 澀谷站 09:00~18:00 ｜ 大宮站 10:00~17:00' }
+        ],
+        steps: [
+          {
+            title: '上野站：兌換 JR PASS ＆ Pensta ecute Ueno Cafe Area',
+            note: '抵達上野站第一時間兌換明日啟用的 6 日廣域 PASS，隨後造訪 Suica 企鵝聯名咖啡店。',
+            mapQuery: 'Pensta エキュート上野店'
+          },
+          {
+            title: '神保町 ＆ 飯田橋散步',
+            note: '走訪神保町古書街、Jump 商店、鐵道書局、露營戶外用品店，以及飯田橋東京大神宮。',
+            mapQuery: '神保町駅'
+          },
+          {
+            title: '新宿 ＆ 澀谷潮流巡禮',
+            note: '逛逛新宿或澀谷的哥吉拉商店（Godzilla Store）、原宿東鄉神社與哈利波特旗艦店。',
+            mapQuery: 'ゴジラ・ストア Shibuya'
+          },
+          {
+            title: '傍晚選配：目黑川冬季燈飾（五反田站 >> JR 大崎）',
+            note: '若時間充裕可前往五反田站沿目黑川欣賞冬季燈飾，再由 JR 大崎搭車返回大宮打包行李。',
+            mapQuery: '目黒川イルミネーション 五反田'
+          }
+        ],
+        candidates: [
+          { category: '景點', name: '哈利波特旗艦店 / 東鄉神社', desc: '原宿區域的三麗鷗聯名御守神社與魔法周邊', mapQuery: '東郷神社 原宿' },
+          { category: '購物', name: '哥吉拉商店（新宿 / 澀谷）', desc: '哥吉拉官方限定周邊專賣店', mapQuery: 'ゴジラ・ストア Tokyo' },
+          { category: '景點', name: '東京大神宮（飯田橋站）', desc: '東京知名結緣神社', mapQuery: '東京大神宮' },
+          { category: '錢湯', name: '壽湯（稻荷町站）', desc: '使用 TOKYO CITY PASS 可享優惠的傳統露天錢湯', mapQuery: '寿湯 東上野' },
+          { category: '備案', name: '豪德寺 / 下北澤', desc: '地鐵只到代代木上原站，需另購票換乘小田急線', mapQuery: '豪徳寺' },
+          { category: '美食', name: '涮涮 辰 西巢鴨店 / 燒肉 Aburu。大塚店 / とんかつ王龍', desc: '大宮回程沿線（巢鴨・大塚一帶）晚餐備案', mapQuery: 'とんかつ王龍' }
+        ]
+      },
+      {
+        id: 'day-6',
+        dayNum: 'DAY 06',
+        shortDate: '12/31',
+        fullDate: '2026/12/31 (四)',
+        region: 'aomori',
+        regionLabel: '青森跨年',
+        title: '新幹線直奔雪國青森・八甲田丸跨年煙火',
+        passes: ['JR 東日本・南北海道 6日廣域PASS (Day 1)'],
+        alerts: [
+          '12/31 除夕日青森市區百貨公司多數於 17:00 提早打烊，採買晚餐或零食請留意時間。'
+        ],
+        timetables: [
+          { label: '東北新幹線', detail: 'Hayabusa 19 ｜ 大宮 11:45 發車 → 新青森 14:43 抵達（全車指定席・已劃位）' },
+          { label: '跨年活動', detail: '八甲田丸跨年煙火 ｜ 廣田神社跨年參拜開放至 02:00' }
+        ],
+        steps: [
+          {
+            title: '大宮飯店退房 ＆ 車站周邊散步',
+            note: '整理大件行李前往 JR 大宮站新幹線月台候車。',
+            mapQuery: '大宮駅'
+          },
+          {
+            title: '11:45 搭乘新幹線 Hayabusa 19 → 14:43 抵達新青森',
+            note: '一路向北穿越雪國景色，抵達新青森站後轉乘 JR 奧羽本線一站至青森站。',
+            mapQuery: '新青森駅'
+          },
+          {
+            title: '青森大和ROYNET酒店入住 ＆ 市區百貨補給',
+            note: '辦理入住後趁百貨 17:00 關門前逛街採買、洗衣服並稍作補眠儲備跨年體力。',
+            mapQuery: 'Daiwa Roynet Hotel Aomori'
+          },
+          {
+            title: '青函連絡船紀念船「八甲田丸」跨年煙火',
+            note: '前往青森港灣區欣賞雪夜港邊與八甲田丸的跨年煙火秀。',
+            mapQuery: '青函連絡船メモリアルシップ八甲田丸'
+          },
+          {
+            title: '廣田神社 跨年參拜（開放至 02:00）',
+            note: '新年第一刻前往青森市區著名的蘋果神社進行初詣參拜。',
+            mapQuery: '廣田神社 青森'
+          }
+        ],
+        candidates: [
+          { category: '美食', name: 'Grilled meat YAKINIKU-SUMIYA', desc: '青森市區炭烤燒肉與厚切牛舌推薦', mapQuery: '炭火焼肉 炭や 青森' }
+        ]
+      },
+      {
+        id: 'day-7',
+        dayNum: 'DAY 07',
+        shortDate: '01/01',
+        fullDate: '2027/01/01 (五)',
+        region: 'aomori',
+        regionLabel: '青森元旦',
+        title: '元旦雙路線提案：青森市區初詣 或 弘前津輕溫泉',
+        passes: ['JR 東日本・南北海道 6日廣域PASS (Day 2)'],
+        alerts: [
+          '⚠️ 弘南鐵道（弘南線）不能使用 JR PASS 也不能刷 Suica 等 IC 卡，需在車站自動售票機現場購票。',
+          '⚠️ 若前往大鱷溫泉，JR 奧羽本線回程末班車為 21:28，務必留意時間！'
+        ],
+        timetables: [
+          { label: '末班車提醒', detail: 'JR 大鱷溫泉 → 青森方向 末班車 21:28' }
+        ],
+        steps: [
+          {
+            title: '【路線 A：睡到自然醒・過中午出發】青森市區悠閒散步',
+            note: '睡飽後漫步青森市區，參拜善知鳥神社、廣田神社（蘋果神社），享受元旦靜謐雪景。',
+            mapQuery: '善知鳥神社'
+          },
+          {
+            title: '【路線 B：早起充實版】早上青森市區 → 下午弘前城下町與溫泉',
+            note: '搭乘 JR 奧羽本線前往弘前，參觀全年無休的「弘前津輕藩睡魔村」，傍晚泡暖呼呼溫泉。',
+            mapQuery: '津軽藩ねぷた村'
+          },
+          {
+            title: '下午溫泉二選一：大鱷溫泉（JR 直達）或 津輕尾上溫泉（轉弘南線）',
+            note: '前往「鱷 come 溫泉」或搭弘南線至「津軽おのえ温泉」，體驗道地津輕日歸湯。',
+            mapQuery: '大鰐町地域交流センター 鰐come'
+          }
+        ],
+        candidates: [
+          { category: '神社', name: '善知鳥神社 / 廣田神社', desc: '青森市區兩大必訪神社，元旦熱鬧氣氛十足', mapQuery: '善知鳥神社 青森' },
+          { category: '景點', name: '弘前津輕藩睡魔村', desc: '元旦全年無休開放，可欣賞巨型睡魔燈籠與津輕三味線演奏', mapQuery: '津軽藩ねぷた村' },
+          { category: '溫泉', name: '鱷 come 溫泉（JR 大鱷溫泉站）', desc: 'JR 出站即達的日歸溫泉設施（注意末班車 21:28）', mapQuery: '鰐come' },
+          { category: '溫泉', name: '津軽おのえ温泉 日帰り宿 福家', desc: 'JR 弘前站轉乘弘南線前往（需現場買票）', mapQuery: '津軽おのえ温泉 日帰り宿 福家' },
+          { category: '備案', name: '八甲山樹冰 / 酸湯溫泉', desc: '元旦期間人潮較多，且往返公車需事先預約', mapQuery: '八甲田ロープウェー' }
+        ]
+      },
+      {
+        id: 'day-8',
+        dayNum: 'DAY 08',
+        shortDate: '01/02',
+        fullDate: '2027/01/02 (六)',
+        region: 'aomori',
+        regionLabel: '函館一日遊',
+        title: '穿越青函隧道！五稜郭星形雪景與函館山百萬夜景',
+        passes: ['JR 東日本・南北海道 6日廣域PASS (Day 3)', '函館市電一日票 (視搭乘次數選購)'],
+        alerts: [
+          '⚠️ 北海道新幹線為「全車指定席」，請務必提前劃好去回程座位！',
+          '⚠️ 冬季函館山纜車末班下山時間為 21:00，賞夜景請抓緊下山排隊時間。'
+        ],
+        timetables: [
+          { label: '去程班次', detail: 'JR 青森 07:34 → 新青森 07:39 ｜ 新幹線 Hayate 93 新青森 07:56 → 新函館北斗 08:52' },
+          { label: '回程方案 1', detail: 'JR 函館 17:55 → 新函館北斗 18:13 ｜ 接新幹線 Hayabusa 44 (18:40發 → 19:42抵新青森)' },
+          { label: '回程方案 2', detail: 'JR 函館 18:06 → 新函館北斗 18:30 ｜ 接新幹線 Hayabusa 44 (18:40發 → 19:42抵新青森)' }
+        ],
+        steps: [
+          {
+            title: '07:34 青森出發 → 07:56 新青森搭新幹線 Hayate 93 → 08:52 抵新函館北斗',
+            note: '穿越海底青函隧道登陸北海道，於新函館北斗站轉乘「函館 Liner」快速列車前往 JR 函館站。',
+            mapQuery: '新函館北斗駅'
+          },
+          {
+            title: '湯倉神社（搭乘函館路面電車）',
+            note: '前往湯之川溫泉區守護神「湯倉神社」，可愛的兔子神籤非常受歡迎。',
+            mapQuery: '湯倉神社 函館'
+          },
+          {
+            title: '五稜郭塔 ＆ 五稜郭公園（全年無休 08:00~19:00）',
+            note: '登上五稜郭塔俯瞰被白雪覆蓋的星形城郭護城河。',
+            mapQuery: '五稜郭タワー'
+          },
+          {
+            title: '金森紅磚倉庫群 ＆ 灣區散步',
+            note: '港邊歷史紅磚倉庫群逛街拍照，品嚐幸運小丑漢堡與六花亭甜點。',
+            mapQuery: '金森赤レンガ倉庫'
+          },
+          {
+            title: '函館山展望台（冬季百萬夜景）',
+            note: '搭乘纜車登頂欣賞世界三大夜景（注意末班下山纜車 21:00，若搭 18:40 新幹線回青森則需抓緊時間下山赴車站）。',
+            mapQuery: '函館山ロープウェイ 山麓駅'
+          },
+          {
+            title: 'JR 函館 → 新函館北斗轉乘新幹線 Hayabusa 44 返回青森',
+            note: '19:42 抵達新青森後轉乘 JR 返回青森飯店休息。',
+            mapQuery: '函館駅'
+          }
+        ],
+        candidates: [
+          { category: '美食', name: '幸運小丑漢堡（ラッキーピエロ）', desc: '函館限定人氣漢堡，推薦中華雞腿堡與起司薯條', mapQuery: 'ラッキーピエロ ベイエリア本店' },
+          { category: '甜點', name: '六花亭 五稜郭店 / 漁火通店', desc: '北海道經典伴手禮，部分生菓子與點心賞味期限較短適合現吃', mapQuery: '六花亭 五稜郭店' }
+        ]
+      },
+      {
+        id: 'day-9',
+        dayNum: 'DAY 09',
+        shortDate: '01/03',
+        fullDate: '2027/01/03 (日)',
+        region: 'sendai',
+        regionLabel: '青森 → 仙台',
+        title: '青森美術館奈良美智、ASPAM 展望台與南下仙台',
+        passes: ['JR 東日本・南北海道 6日廣域PASS (Day 4)'],
+        alerts: [
+          '拖著大件行李抵達仙台站時，建議走「地下通道」轉乘地鐵南北線（綠線）搭 1 站至「廣瀨通站」，從「東出口」搭電梯至地面最省力！'
+        ],
+        timetables: [
+          { label: '南下新幹線', detail: 'JR 青森 → 新青森 (17:26→17:31 或 18:11→18:15) ｜ 新幹線 新青森 18:25 → 仙台 19:53' }
+        ],
+        steps: [
+          {
+            title: '青森飯店退房寄放行李 → 搭巴士前往「青森縣立美術館」＆「縄文時遊館」',
+            note: '1/2 起已恢復正常開館，必看奈良美智巨型《青森犬》與三內丸山繩文遺跡博物館。',
+            mapQuery: '青森県立美術館'
+          },
+          {
+            title: '返回青森市區：青森縣觀光物產館 ASPAM（13樓展望台）',
+            note: '三角形建築地標，登上 13 樓展望台眺望陸奧灣與八甲田山，1 樓可採買青森蘋果伴手禮。',
+            mapQuery: '青森県観光物産館アスパム'
+          },
+          {
+            title: '18:25 新青森搭乘新幹線 → 19:53 抵達仙台',
+            note: '取回行李前往新青森站，搭乘新幹線一路南下抵達宮城縣仙台市。',
+            mapQuery: '仙台駅'
+          },
+          {
+            title: '仙台地下通道 → 地鐵南北線「廣瀨通站」東出口電梯 → 入住三井花園飯店仙台',
+            note: '依循地下指標轉乘綠線地鐵僅需 1 站，東出口有電梯可直達飯店周邊。',
+            mapQuery: 'Mitsui Garden Hotel Sendai'
+          }
+        ],
+        candidates: [
+          { category: '景點', name: '三內丸山遺跡（縄文時遊館）', desc: '緊鄰青森美術館的世界文化遺產繩文時代聚落遺跡', mapQuery: '三内丸山遺跡' }
+        ]
+      },
+      {
+        id: 'day-10',
+        dayNum: 'DAY 10',
+        shortDate: '01/04',
+        fullDate: '2027/01/04 (一)',
+        region: 'sendai',
+        regionLabel: '仙台篇',
+        title: '體力雙方案：山寺雪景登高 或 仙台海洋森林水族館＋仙台港 Outlet',
+        passes: ['JR 東日本・南北海道 6日廣域PASS (Day 5)'],
+        alerts: [
+          '今日為「體力雙方案」：有體力走階梯看景選「山寺」；沒體力或想輕鬆逛街選「水族館＋三井 OUTLET PARK 仙台港」（兩者就在旁邊順路）。',
+          '💡 若改走下方「東北溫泉鄉備案」，幾乎所有溫泉區都需由 JR 轉乘路線巴士，出發前請務必先確認冬季去回程公車時刻表。'
+        ],
+        timetables: [],
+        steps: [
+          {
+            title: '【方案 A：有體力版】JR 仙台 → JR 山寺（立石寺雪景 ＋ 三井 OUTLET PARK 仙台港）',
+            note: '搭乘 JR 仙山線前往山形縣山寺，冬季水墨畫般的峭壁古剎景色絕美，適合體力充沛時挑戰登高。',
+            mapQuery: '山寺 立石寺'
+          },
+          {
+            title: '【方案 B：輕鬆逛街版】JR 中野榮 → 仙台海洋森林水族館 ＋ 三井 OUTLET PARK 仙台港',
+            note: '體力保留時直接搭 JR 仙石線至中野榮站，水族館就在三井 OUTLET PARK 仙台港附近，逛水族館與 Outlet 順路好搭配。',
+            mapQuery: '仙台うみの杜水族館'
+          }
+        ],
+        candidates: [
+          { category: '溫泉備案', name: '秋保溫泉（市太郎の湯 日歸溫泉）', desc: '距離仙台市區最近的歷史名湯，轉乘巴士約 40–50 分鐘', mapQuery: '秋保温泉 天守閣自然公園 市太郎の湯' },
+          { category: '溫泉備案', name: '鳴子溫泉鄉', desc: 'JR 陸羽東線直達，擁有日本 11 種泉質中的 9 種名湯', mapQuery: '鳴子温泉駅' },
+          { category: '溫泉備案', name: '藏王樹冰 ＆ 藏王溫泉（湯之花茶屋 新左衛門之湯）', desc: 'JR 山形站轉乘巴士上山欣賞冬季限定雪怪樹冰', mapQuery: '蔵王温泉 湯の花茶屋 新左衛門の湯' },
+          { category: '溫泉備案', name: '田澤湖（乳頭溫泉鄉）', desc: '新幹線至田澤湖站轉乘羽後交通巴士前往秘湯', mapQuery: '乳頭温泉郷' },
+          { category: '溫泉備案', name: '花卷溫泉（山之神 日歸溫泉）', desc: '岩手縣經典溫泉鄉日歸泡湯選擇', mapQuery: '山の神温泉 優香苑' }
+        ]
+      },
+      {
+        id: 'day-11',
+        dayNum: 'DAY 11',
+        shortDate: '01/05',
+        fullDate: '2027/01/05 (二)',
+        region: 'sendai',
+        regionLabel: '仙台篇',
+        title: '金蛇水神社強運招財 ＆ 松島海岸・松島離宮夜間點燈',
+        passes: ['JR 東日本・南北海道 6日廣域PASS (Day 6 ・ 最後一日)'],
+        alerts: [
+          '今日為 6 日廣域 PASS 最後一天使用期限，JR 岩沼、JR 松島海岸等區間皆可充分發揮票券效益！'
+        ],
+        timetables: [],
+        steps: [
+          {
+            title: 'JR 仙台 → JR 岩沼 → 轉乘計程車來回「金蛇水神社」',
+            note: '東北最強金運財運神社！由岩沼站轉乘計程車約 10 分鐘即達，參拜後搭計程車返回 JR 岩沼站。',
+            mapQuery: '金蛇水神社'
+          },
+          {
+            title: 'JR 岩沼 → 經仙台轉車 → JR 松島海岸',
+            note: '前往日本三景之一的「松島」，漫步海岸邊與五大堂、福浦橋。',
+            mapQuery: '松島海岸駅'
+          },
+          {
+            title: '宮城縣松島離宮（夜間點燈・需購票） / 松島日歸溫泉',
+            note: '傍晚欣賞松島離宮夢幻庭園燈光秀，或於松島海岸飯店體驗海景日歸溫泉後返回仙台。',
+            mapQuery: '宮城県松島離宮'
+          }
+        ],
+        candidates: [
+          { category: '美食', name: '松島魚市場 / 牡蠣小屋', desc: '冬季正是松島肥美牡蠣的盛產季節', mapQuery: '松島さかな市場' }
+        ]
+      },
+      {
+        id: 'day-12',
+        dayNum: 'DAY 12',
+        shortDate: '01/06',
+        fullDate: '2027/01/06 (三)',
+        region: 'sendai',
+        regionLabel: '返程日',
+        title: '仙台朝市海鮮早餐、名取 AEON 最後採買與平安返台',
+        passes: ['西瓜卡 Suica / 仙台機場Access線'],
+        alerts: [
+          '預計 14:00 抵達仙台機場辦理登機託運（星宇航空 JX863 17:25 起飛）。'
+        ],
+        timetables: [
+          { label: '機場集合', detail: '預計 14:00 抵達仙台機場辦理登機' },
+          { label: '回程班機', detail: '1/6 17:25 星宇航空 JX863 仙台起飛 → 20:35 抵達桃園機場' }
+        ],
+        steps: [
+          {
+            title: '飯店退房寄放行李 → 仙台朝市早餐與伴手禮採買',
+            note: '距離仙台站步行僅 5 分鐘的「仙台的廚房」，品嚐海鮮丼、可樂餅與新鮮水果。',
+            mapQuery: '仙台朝市'
+          },
+          {
+            title: '永旺夢樂城 名取（AEON Mall Natori）',
+            note: '搭乘仙台機場 Access 線直達「杜せきのした駅」（杜關之下站），緊鄰機場前一站，最適合上機前最後補貨與午餐。',
+            mapQuery: 'イオンモール名取'
+          },
+          {
+            title: '14:00 抵達仙台機場 → 17:25 搭乘星宇航空 JX863 返抵桃園 (20:35)',
+            note: '從杜關之下站搭機場線僅 1 站（約 7 分鐘）即達仙台機場，輕鬆辦理登機滿載而歸。',
+            mapQuery: '仙台空港'
+          }
+        ],
+        candidates: []
+      }
+    ];
+
+    const CHECKLIST_ITEMS = [
+      { id: 'task-tpe-checkin', text: '12/26 預計 09:30 到桃園第一航廈報到' },
+      { id: 'task-suica', text: '12/27 羽田單軌假日套票 + 啟用都營一日券' },
+      { id: 'task-tokunai', text: '12/28 高田馬場購 Tokunai Pass & 府中 RAKU SPA 優先' },
+      { id: 'task-jrpass', text: '12/30 晚上 9 點前完成兌換 6 日廣域 JR PASS' },
+      { id: 'task-shinkansen', text: '確認 1/2 北海道新幹線去回程全車指定席劃位' },
+      { id: 'task-sendai-exit', text: '1/3 仙台站走地下通道轉綠線至廣瀨通「東出口電梯」' }
+    ];
+
+    const dateNavPills = document.getElementById('date-nav-pills');
+    const itineraryContainer = document.getElementById('itinerary-container');
+    const checklistContainer = document.getElementById('checklist-container');
+
+    const safeStorage = {
+      get(key) {
+        try {
+          return window.localStorage.getItem(key);
+        } catch (e) {
+          return null;
+        }
+      },
+      set(key, val) {
+        try {
+          window.localStorage.setItem(key, val);
+        } catch (e) {}
+      }
+    };
+
+    function renderDatePills() {
+      dateNavPills.innerHTML = ITINERARY_DATA.map((day, idx) => `
+        <a href="#${day.id}"
+           data-target="${day.id}"
+           data-region="${day.region}"
+           class="date-pill inline-flex flex-col items-center justify-center px-3 py-1.5 rounded-xl border text-center transition-all shrink-0 ${
+             idx === 0
+               ? 'bg-terracotta text-white border-terracotta shadow-sm'
+               : 'bg-surface text-charcoal border-hairline hover:border-terracotta/50'
+           }">
+          <span class="text-[10px] font-bold tracking-wider opacity-85 leading-none">${day.dayNum.replace('DAY ', 'D')}</span>
+          <span class="text-xs font-bold mt-0.5 leading-none">${day.shortDate}</span>
+        </a>
+      `).join('');
+    }
+
+    function renderChecklist() {
+      let savedState = {};
+      try {
+        savedState = JSON.parse(safeStorage.get('tohoku_2026_tasks_v2') || '{}');
+      } catch (e) {
+        savedState = {};
+      }
+
+      checklistContainer.innerHTML = CHECKLIST_ITEMS.map(item => {
+        const checked = !!savedState[item.id];
+        return `
+          <label class="flex items-start gap-2 p-2 rounded-lg bg-sand/60 border border-hairline/80 cursor-pointer hover:bg-sand transition-colors">
+            <input type="checkbox" data-task-id="${item.id}" class="task-checkbox mt-0.5 rounded border-hairline text-cedar focus:ring-cedar" ${checked ? 'checked' : ''} />
+            <span class="leading-snug text-charcoal select-none">${item.text}</span>
+          </label>
+        `;
+      }).join('');
+
+      checklistContainer.querySelectorAll('.task-checkbox').forEach(cb => {
+        cb.addEventListener('change', (e) => {
+          const id = e.target.getAttribute('data-task-id');
+          savedState[id] = e.target.checked;
+          safeStorage.set('tohoku_2026_tasks_v2', JSON.stringify(savedState));
+        });
+      });
+    }
+
+    function getRegionBadgeClass(region) {
+      switch (region) {
+        case 'tokyo':
+          return 'bg-terracotta-light text-terracotta border-terracotta/25';
+        case 'aomori':
+          return 'bg-cedar-light text-cedar border-cedar/25';
+        case 'sendai':
+          return 'bg-amberwarm-light text-amberwarm border-amberwarm/25';
+        default:
+          return 'bg-sand text-charcoal border-hairline';
+      }
+    }
+
+    function renderItinerary() {
+      itineraryContainer.innerHTML = ITINERARY_DATA.map((day) => {
+        const passesHtml = day.passes.map(pass => `
+          <span class="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-md bg-sand text-charcoal border border-hairline">
+            <svg class="w-3 h-3 text-cedar shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/>
+            </svg>
+            ${pass}
+          </span>
+        `).join('');
+
+        const alertsHtml = day.alerts.length > 0 ? `
+          <div class="mt-4 space-y-2">
+            ${day.alerts.map(alertText => `
+              <div class="p-3 rounded-xl bg-amberwarm-light border border-amberwarm/30 text-xs sm:text-sm text-charcoal leading-relaxed">
+                ${alertText}
+              </div>
+            `).join('')}
+          </div>
+        ` : '';
+
+        const timetablesHtml = day.timetables.length > 0 ? `
+          <div class="mt-4 p-3 rounded-xl bg-cedar-light/60 border border-cedar/20 space-y-1.5">
+            ${day.timetables.map(tt => `
+              <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-2 text-xs sm:text-sm">
+                <span class="font-bold text-cedar shrink-0">🕒 ${tt.label}：</span>
+                <span class="text-charcoal font-medium">${tt.detail}</span>
+              </div>
+            `).join('')}
+          </div>
+        ` : '';
+
+        const stepsHtml = day.steps.map((step) => {
+          const mapUrl = step.mapQuery
+            ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(step.mapQuery)}`
+            : null;
+          return `
+            <div class="timeline-item relative pl-7 pb-5 last:pb-1">
+              <div class="timeline-line">
+                <span class="absolute left-0 top-1.5 w-3.5 h-3.5 rounded-full border-2 border-terracotta bg-surface flex items-center justify-center">
+                  <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+                </span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+                <div class="space-y-1">
+                  <h4 class="text-sm sm:text-base font-bold text-charcoal leading-snug">
+                    ${step.title}
+                  </h4>
+                  ${step.note ? `<p class="text-xs sm:text-sm text-slate leading-relaxed">${step.note}</p>` : ''}
+                </div>
+                ${mapUrl ? `
+                  <a href="${mapUrl}" target="_blank" rel="noopener noreferrer"
+                     class="self-start shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium bg-paper border border-hairline text-charcoal hover:bg-charcoal hover:text-white hover:border-charcoal transition-colors"
+                     title="在 Google Maps 中開啟">
+                    <svg class="w-3 h-3 text-terracotta" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+                    </svg>
+                    地圖 ↗
+                  </a>
+                ` : ''}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        const candidatesHtml = day.candidates.length > 0 ? `
+          <div class="mt-4 pt-3.5 border-t border-hairline">
+            <button type="button"
+                    class="backup-toggle w-full flex items-center justify-between text-left py-1.5 px-2.5 rounded-lg bg-sand/70 hover:bg-sand transition-colors"
+                    aria-expanded="false">
+              <span class="text-xs sm:text-sm font-bold text-charcoal flex items-center gap-1.5">
+                <span class="text-terracotta">✦</span>
+                口袋景點、美食與備案（共 ${day.candidates.length} 項）
+              </span>
+              <span class="backup-arrow text-xs font-medium text-slate transition-transform duration-200">展開 ▼</span>
+            </button>
+
+            <div class="backup-content hidden mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              ${day.candidates.map(cand => {
+                const candMapUrl = cand.mapQuery
+                  ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cand.mapQuery)}`
+                  : null;
+                return `
+                  <div class="p-3 rounded-xl bg-paper border border-hairline flex flex-col justify-between gap-2">
+                    <div>
+                      <div class="flex items-center justify-between gap-2 mb-1">
+                        <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-surface border border-hairline text-cedar">${cand.category}</span>
+                        ${candMapUrl ? `
+                          <a href="${candMapUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-medium text-terracotta hover:underline">
+                            Google Maps ↗
+                          </a>
+                        ` : ''}
+                      </div>
+                      <div class="text-sm font-bold text-charcoal">${cand.name}</div>
+                      <p class="text-xs text-slate mt-0.5 leading-relaxed">${cand.desc}</p>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        ` : '';
+
+        return `
+          <article id="${day.id}" data-region="${day.region}" class="day-card bg-surface border border-hairline rounded-2xl p-5 sm:p-7 shadow-editorial">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-hairline">
+              <div class="flex items-center gap-2.5">
+                <span class="font-serif text-sm sm:text-base font-black tracking-wider text-terracotta">${day.dayNum}</span>
+                <span class="text-hairline">|</span>
+                <span class="text-sm sm:text-base font-bold text-charcoal">${day.fullDate}</span>
+              </div>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full border ${getRegionBadgeClass(day.region)}">
+                ${day.regionLabel}
+              </span>
+            </div>
+
+            <h3 class="mt-3.5 font-serif text-xl sm:text-2xl font-bold text-charcoal leading-snug">
+              ${day.title}
+            </h3>
+
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              ${passesHtml}
+            </div>
+
+            ${alertsHtml}
+            ${timetablesHtml}
+
+            <div class="mt-5 pt-4 border-t border-hairline/70">
+              <div class="text-xs font-bold tracking-wider uppercase text-slate mb-3.5">
+                暫定行程動線
+              </div>
+              <div class="space-y-0.5">
+                ${stepsHtml}
+              </div>
+            </div>
+
+            ${candidatesHtml}
+          </article>
+        `;
+      }).join('');
+    }
+
+    function initInteractions() {
+      document.querySelectorAll('.backup-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const content = btn.nextElementSibling;
+          const arrow = btn.querySelector('.backup-arrow');
+          const isHidden = content.classList.contains('hidden');
+          content.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          arrow.textContent = isHidden ? '收合 ▲' : '展開 ▼';
+        });
+      });
+
+      const toggleAllBackupsBtn = document.getElementById('toggle-all-backups-btn');
+      const backupsBtnLabel = document.getElementById('backups-btn-label');
+      let allBackupsExpanded = false;
+
+      toggleAllBackupsBtn.addEventListener('click', () => {
+        allBackupsExpanded = !allBackupsExpanded;
+        document.querySelectorAll('.backup-toggle').forEach(btn => {
+          const content = btn.nextElementSibling;
+          const arrow = btn.querySelector('.backup-arrow');
+          if (allBackupsExpanded) {
+            content.classList.remove('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+            arrow.textContent = '收合 ▲';
+          } else {
+            content.classList.add('hidden');
+            btn.setAttribute('aria-expanded', 'false');
+            arrow.textContent = '展開 ▼';
+          }
+        });
+        backupsBtnLabel.textContent = allBackupsExpanded ? '收合全部備案' : '展開全部備案';
+      });
+
+      const toggleQuickrefBtn = document.getElementById('toggle-quickref-btn');
+      const quickrefBtnLabel = document.getElementById('quickref-btn-label');
+      const quickrefPanel = document.getElementById('quickref-panel');
+      let quickrefOpen = true;
+
+      toggleQuickrefBtn.addEventListener('click', () => {
+        quickrefOpen = !quickrefOpen;
+        quickrefPanel.classList.toggle('hidden', !quickrefOpen);
+        quickrefBtnLabel.textContent = quickrefOpen ? '收合航班與住宿' : '展開航班與住宿';
+      });
+
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const dayCards = document.querySelectorAll('.day-card');
+      const datePills = document.querySelectorAll('.date-pill');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const selectedRegion = btn.getAttribute('data-filter');
+
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-charcoal', 'text-white');
+            b.classList.add('bg-sand', 'text-charcoal');
+          });
+          btn.classList.remove('bg-sand', 'text-charcoal');
+          btn.classList.add('bg-charcoal', 'text-white');
+
+          dayCards.forEach(card => {
+            const cardRegion = card.getAttribute('data-region');
+            if (selectedRegion === 'all' || cardRegion === selectedRegion) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+
+          datePills.forEach(pill => {
+            const pillRegion = pill.getAttribute('data-region');
+            if (selectedRegion === 'all' || pillRegion === selectedRegion) {
+              pill.classList.remove('hidden');
+            } else {
+              pill.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      document.getElementById('reset-tasks-btn').addEventListener('click', () => {
+        safeStorage.set('tohoku_2026_tasks_v2', '{}');
+        renderChecklist();
+      });
+
+      function updateActivePillOnScroll() {
+        const scrollPos = window.scrollY + 170;
+        let currentId = null;
+
+        dayCards.forEach(card => {
+          if (!card.classList.contains('hidden') && card.offsetTop <= scrollPos) {
+            currentId = card.id;
+          }
+        });
+
+        if (currentId) {
+          datePills.forEach(pill => {
+            const isTarget = pill.getAttribute('data-target') === currentId;
+            if (isTarget) {
+              pill.classList.remove('bg-surface', 'text-charcoal', 'border-hairline');
+              pill.classList.add('bg-terracotta', 'text-white', 'border-terracotta', 'shadow-sm');
+              pill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            } else {
+              pill.classList.remove('bg-terracotta', 'text-white', 'border-terracotta', 'shadow-sm');
+              pill.classList.add('bg-surface', 'text-charcoal', 'border-hairline');
+            }
+          });
+        }
+      }
+
+      let scrollTicking = false;
+      window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+          window.requestAnimationFrame(() => {
+            updateActivePillOnScroll();
+            scrollTicking = false;
+          });
+          scrollTicking = true;
+        }
+      }, { passive: true });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderDatePills();
+      renderChecklist();
+      renderItinerary();
+      initInteractions();
+    });
+  </script>
+</body>
+</html>
